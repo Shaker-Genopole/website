@@ -156,7 +156,7 @@ export const phases: Phase[] = [
     end: 12,
     events: [
       { title: "Public blockchain for the AIoT platform", text: "SLA proofs settled on a public chain." },
-      { title: "SATT Paris-Saclay application (2027)", text: "Maturation funding to turn the patented method into a product." },
+      { title: "SATT Paris-Saclay application (2027)", text: "Maturation funding to turn the proposed method into a product." },
       { title: "D4Gen Hackathon 2027", text: "Pitch the matured platform to hospital and industry partners." },
     ],
   },
